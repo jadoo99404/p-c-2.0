@@ -1,0 +1,8 @@
+PyQt6>=6.6.0
+selenium>=4.16.0
+webdriver-manager>=4.0.1
+selenium-stealth>=1.0.6
+requests>=2.31.0  
+python-dotenv>=1.0.0  
+colorama>=0.4.6  
+pytest>=7.4.0
